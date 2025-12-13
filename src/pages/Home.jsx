@@ -1,7 +1,7 @@
-import { motion } from 'framer-motion'
-import { useEffect, useMemo, useState } from 'react'
-import { FaLinkedin, FaGithub, FaWhatsapp } from "react-icons/fa";
-import ParticlesBackground from '../components/ParticlesBackground'
+import { motion } from 'framer-motion';
+import { useEffect, useMemo, useState } from 'react';
+import { FaGithub, FaLinkedin, FaWhatsapp } from "react-icons/fa";
+import ParticlesBackground from '../components/ParticlesBackground';
 
 const Home = () => {
 
@@ -123,7 +123,7 @@ const Home = () => {
               View My Work
 
             </a>
-            <a href="./resume.pdf"
+            <a href="./AnilResume.pdf"
               download
               className='px-5  md:px-6 py-3 rounded-full md:text-lg text-black bg-white hover:bg-gray-200  
             shadow-lg hover:scale-105 transition-all '

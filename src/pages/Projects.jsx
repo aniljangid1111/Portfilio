@@ -9,6 +9,7 @@ import weather from '../assets/weather.png'
 import ProjectCard from '../components/ProjectCard'
 import monstaHome from '../assets/monstaHome.png'
 import adminPanel from '../assets/Admin.png'
+import toDoLisr from '../assets/Todolist.png'
 
 
 
@@ -39,8 +40,13 @@ const Projects = () => {
       image2: age,
       name2: 'Age Calculator',
       link2: 'https://aniljangid1111.github.io/Age_calculator/',
-
     },
+    {
+      image1: toDoLisr,
+      name: 'To-Do List',
+      link: 'https://todolistproject1122.netlify.app/',
+
+    }
 
 
   ]

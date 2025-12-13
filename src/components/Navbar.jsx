@@ -13,7 +13,7 @@ export default function Navbar() {
     const home = document.querySelector("#home");
     if (!home) return true; // fallback
     const rect = home.getBoundingClientRect();
-    return rect.top <= 0 && rect.bottom >= 200; 
+    return rect.top <= 0 && rect.bottom >= 200;
   };
 
   useEffect(() => {
@@ -44,7 +44,7 @@ export default function Navbar() {
         if (!isInHomeSection()) {
           setShowNav(false);
         }
-      }, 3000);
+      }, 4000);
       setTimer(newTimer);
     };
 
@@ -56,15 +56,16 @@ export default function Navbar() {
     <>
       <nav
         className={`fixed top-0 left-0 w-full px-6 py-4 flex justify-between items-center z-50 
-          transition-transform duration-500 
+          transition-transform duration-500  select-none
           ${showNav ? "translate-y-0" : "-translate-y-full"}
         `}
       >
         {/* Logo */}
-        <div className="flex items-center">
-          <img src={logo} className="w-12" />
+        <a href="#home" className="flex items-center cursor-pointer hover:scale-105 transition-transform duration-300">
+          <img src={logo} className="w-12 pointer-events-none" />
           <div className="text-2xl font-bold text-white ml-2">Anil</div>
-        </div>
+        </a>
+
 
         {/* MENU BUTTON */}
         <button

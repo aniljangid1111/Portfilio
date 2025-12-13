@@ -157,7 +157,7 @@ const Contact = () => {
           onSubmit={sendEmail}
           className="flex flex-col w-full py-10 gap-4 bg-black/70 backdrop-blur-xl border border-white/20 p-8 rounded-xl shadow-xl"
         >
-          <h1 className="font-bold text-xl">Send Us a Message</h1>
+          <h1 className="font-bold text-xl">Send a Message</h1>
 
           {/* NAME */}
           <div>
