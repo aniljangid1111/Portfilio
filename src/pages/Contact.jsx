@@ -130,16 +130,16 @@ const Contact = () => {
 
 
           {/* PHONE */}
-          <a href="tel:+918441937079">
+          {/* <a >
             <div className="relative mb-5 md:mb-0 rounded-xl px-5 py-3 md:px-7 md:py-4 flex gap-5 items-center cursor-pointer bg-linear-to-br from-[#061D1C] via-black to-[#0A2B29] bg-opacity-20 backdrop-blur-2xl hover:bg-opacity-40">
               <div className="text-2xl"><FaPhoneAlt /></div>
               <div className="flex flex-col gap-2 md:gap-1">
                 <p>Phone</p>
                 <span className="w-40 h-1 bg-linear-to-r from-[#00bf8f] via-[#1cd8d2] to-[#302b63]"></span>
-                <p className="font-semibold text-sm md:text-md">+91 8441937079</p>
+                <p className="font-semibold text-sm md:text-md">+91</p>
               </div>
             </div>
-          </a>
+          </a> */}
 
         </motion.div>
       </div>

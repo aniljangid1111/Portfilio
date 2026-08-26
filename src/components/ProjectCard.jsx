@@ -9,7 +9,7 @@ const ProjectCard = (props) => {
             {/* Card 1 */}
             <div className="lg:w-1/2 group transition-all relative rounded-none hover:rounded-[50px] overflow-hidden h-full">
                 <img
-                    className="h-full w-full object-cover"
+                    className="h-full w-full object-cover object-top"
                     src={props.image1}
                     alt={props.name}
                 />
@@ -66,7 +66,7 @@ const ProjectCard = (props) => {
                     <div className="lg:w-1/2 group transition-all relative rounded-none hover:rounded-[50px] overflow-hidden h-full">
 
                         <img
-                            className="h-full w-full object-cover"
+                            className="h-full w-full object-cover object-top"
                             src={props.image2}
                             alt={props.nam2}
                         />

@@ -11,12 +11,25 @@ import monstaHome from '../assets/monstaHome.png'
 import nike from '../assets/nike.png'
 import weather from '../assets/weather.png'
 import ProjectCard from '../components/ProjectCard'
+import mountabu from '../assets/npmountabu.png'
+import sbmg from '../assets/sbmg.png'
 
 
 
 
 const Projects = () => {
   const projects = [
+    {
+      image1: mountabu,
+      name: 'NP Mount Abu - Government Project',
+      gitLink: 'https://github.com/garvitj2003/mount-abu',
+      link: 'https://npmountabu.rajasthan.gov.in/',
+      image2: sbmg,
+      name2: 'SBMG- Swachh Bharat Mission Gramin',
+      gitLink2: 'https://github.com/Vysion-Technology/SBMG-Frontend',
+      link2: 'https://sbmg.rajasthan.gov.in/',
+      // image3: monsta3,
+    },
     {
       image1: monstaHome,
       name: 'Monsta Furniture – Full Stack',
@@ -64,20 +77,45 @@ const Projects = () => {
 
   gsap.registerPlugin(ScrollTrigger)
   useGSAP(() => {
-    gsap.from(".hero", {
-      height: "100px",
-      stagger: {
-        amount: 0.4
+    const mm = gsap.matchMedia();
+
+    mm.add(
+      {
+        isMobile: "(max-width: 767px)",
+        isTablet: "(min-width: 768px) and (max-width: 1023px)",
+        isDesktop: "(min-width: 1024px)",
       },
-      scrollTrigger: {
-        trigger: ".lol",
-        markers: false,
-        start: "top 100%",
-        end: "top -100%",
-        scrub: true,
-      },
-    });
-  });
+      (context) => {
+        const { isMobile, isTablet } = context.conditions;
+        const endHeight = isMobile ? "500px" : isTablet ? "650px" : "500px";
+
+        const cards = gsap.utils.toArray(".hero");
+
+        cards.forEach((card) => {
+          gsap.fromTo(
+            card,
+            { height: "100px" },
+            {
+              height: endHeight,
+              ease: "none",
+              scrollTrigger: {
+                trigger: card.closest(".hero-wrapper"),
+                start: "top bottom",
+                end: "top 20%",
+                scrub: true,
+                markers: false,
+                invalidateOnRefresh: true,
+              },
+            }
+          );
+        });
+
+        ScrollTrigger.refresh();
+      }
+    );
+
+    return () => mm.revert();
+  }, []);
 
 
   return (
@@ -99,9 +137,13 @@ const Projects = () => {
         <div className='lol -lg:mt-10'>
           {
             projects.map((v, i) => {
-              return <div key={i} className='hero w-full lg:h-[500px]  mb-4 flex flex-col lg:flex-row lg:gap-4 gap-2'>
-                <ProjectCard link={v.link} link2={v.link2} gitLink={v.gitLink} gitLink2={v.gitLink2} image1={v.image1} name={v.name} image2={v.image2} name2={v.name2} />
-              </div>
+              return (
+                <div key={i} className='hero-wrapper relative w-full h-[500px] md:h-[650px] lg:h-[500px] mb-4 overflow-hidden'>
+                  <div className='hero absolute top-0 left-0 w-full flex flex-col lg:flex-row lg:gap-4 gap-2'>
+                    <ProjectCard link={v.link} link2={v.link2} gitLink={v.gitLink} gitLink2={v.gitLink2} image1={v.image1} name={v.name} image2={v.image2} name2={v.name2} />
+                  </div>
+                </div>
+              )
             })
           }
 
