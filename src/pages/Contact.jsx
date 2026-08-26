@@ -109,7 +109,7 @@ const Contact = () => {
       </div>
 
       {/* DESKTOP EMAIL + PHONE CARDS */}
-      <div className=" absolute left-15 md:left-5 bottom-5">
+      <div className=" absolute left-15 md:left-5 hidden md:block  bottom-5">
         <motion.div
           initial={{ opacity: 0, x: -20 }}
           whileInView={{ opacity: 1, x: 0 }}

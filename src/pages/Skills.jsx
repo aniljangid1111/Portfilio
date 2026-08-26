@@ -76,7 +76,7 @@ const Skills = () => {
         variants={containerVariants}
         initial="hidden"
         animate={isInView ? "visible" : "hidden"}
-        className="grid z-100  grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-6 w-full"
+        className="grid text-center z-100  grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-6 w-full"
       >
         {skills.map((skill, index) => (
           <motion.div

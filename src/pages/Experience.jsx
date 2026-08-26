@@ -51,11 +51,26 @@ const Experience = () => {
         "Improved UI consistency and performance with reusable components.",
       ],
     },
+    {
+      title: "Full-Stack Developer",
+      company: "Vysion Technology",
+      time: "jan 2026 – Present",
+      points: [
+        "Developed and maintained scalable web applications using Next.js, React.js, TypeScript, and Tailwind CSS.",
+        "Worked on the SBMG (Swachh Bharat Mission Gramin) project, developing new features and resolving production bugs.",
+        "Contributed to the NP Mount Abu project by implementing responsive UI components, integrating REST APIs, and improving user experience.",
+        "Fixed complex frontend bugs, optimized application performance, and enhanced code quality through reusable components.",
+        "Collaborated with QA testers to identify, debug, and resolve issues before production deployment.",
+        "Implemented role-based dashboards, dynamic forms, document management, and data visualization modules.",
+        "Integrated backend APIs, handled authentication flows, and managed application state efficiently.",
+        "Participated in code reviews, Git version control, testing, deployment, and agile development workflows."
+      ],
+    },
   ];
 
   return (
-    
-    <section  id="experience" ref={sectionRef} className="w-full min-h-screen py-20 bg-black text-white relative overflow-hidden">
+
+    <section id="experience" ref={sectionRef} className="w-full min-h-screen py-20 bg-black text-white relative overflow-hidden">
       <h2 className="text-5xl font-bold uppercase mb-16 ml-10 text-center relative inline-block mx-auto">
         Experience
         <span className="absolute left-1/2 -bottom-3 -translate-x-1/2 w-40 h-1 bg-linear-to-r from-[#302b63] via-[#00bf8f] to-[#1cd8d2]"></span>
